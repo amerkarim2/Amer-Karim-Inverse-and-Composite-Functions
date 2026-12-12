@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-inverse-and-composite-functions",
+  "version": "1.0.0",
+  "description": "Inverse and composite functions: f(g(x)), g(f(x)), the inverse at a value, and the check that a function and its inverse undo each other - an Arabic maths study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["maths", "functions", "inverse function", "composite function", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
